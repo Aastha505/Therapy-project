@@ -7,7 +7,7 @@ const About = () => {
   const credentials = [
     { icon: <GraduationCap size={24} />, text: "PhD in Education" },
     { icon: <Award size={24} />, text: "NET Qualified" },
-    { icon: <Heart size={24} />, text: "Specialization in Adolescent Girls' Child Psychology" },
+    { icon: <Heart size={24} />, text: "Specialization in CBT, Trauma & Grief Therapy" },
     { icon: <ShieldCheck size={24} />, text: "Barkatullah University, Bhopal" }
   ];
 
@@ -26,7 +26,7 @@ const About = () => {
             Meet Dr. Sheetal Gupta
           </h2>
           <h3 className="about-roles">
-            Mental Health Therapist • Counsellor • Suicide Prevention Gatekeeper
+            CBT Practitioner • Trauma & Grief Therapist • Suicide Prevention Gatekeeper
           </h3>
           
           <div className="about-text">
